@@ -53,10 +53,10 @@ const observer = new IntersectionObserver((entries) => {
 
 // Aplicar animaciones de entrada
 document.addEventListener("DOMContentLoaded", () => {
-  const forteDate = document.getElementById("forte-date")
+  const forteDate = document.getElementById("current-job-date")
   if (forteDate) {
     const startYear = 2026
-    const startMonth = 1 // Febrero en base 0
+    const startMonth = 7 // Agosto en base 0
     const today = new Date()
     const monthDiff = (today.getFullYear() - startYear) * 12 + (today.getMonth() - startMonth)
     const months = Math.max(0, monthDiff + 1)
